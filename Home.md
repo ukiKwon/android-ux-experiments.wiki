@@ -14,4 +14,4 @@ Welcome to the HGuide_template wiki!
 
 
 ## 4. Reference
-- git document guide : https://gist.github.com/ninanung/2b81a5db946c26c98c573e3662a92b62
+- [git document guide](https://gist.github.com/ninanung/2b81a5db946c26c98c573e3662a92b62)
