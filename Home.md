@@ -4,7 +4,7 @@ Welcome to the HGuide_template wiki!
 
 ## 2. Operation  
 (1) Pop-up : when intro-pages/services are on systems, pop-up is going to operate.  
-(2) highlight : when step-by-step pages/services are on systems, highlight is going to operate.  
+(2) Highlight : when step-by-step pages/services are on systems, highlight is going to operate.  
 
 ## 3. Achitec  
 (1) usecase  
