@@ -1,4 +1,3 @@
-Welcome to the HGuide_template wiki!
 ## 1. What is HGuide?   
 - **" HGude "** is a development model like template to help people to use their applications faster. It points some operations like buttons by pop-up and highlighting. This is very simple conception but most of applications ignore it.  
 
