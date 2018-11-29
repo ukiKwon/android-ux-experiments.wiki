@@ -11,3 +11,7 @@ Welcome to the HGuide_template wiki!
 ![< Sorry, not found >](https://github.com/snrndi121/HGuide_template/blob/master/doc/uml/pic/hg_usecase.png)  
 (2) activity  
 ![< Sorry, not found >](https://github.com/snrndi121/HGuide_template/blob/master/doc/uml/pic/hg_activity.png)  
+
+
+## 4. Reference
+- git document guide : https://gist.github.com/ninanung/2b81a5db946c26c98c573e3662a92b62
