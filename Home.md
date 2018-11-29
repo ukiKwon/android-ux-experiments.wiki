@@ -1,13 +1,13 @@
 Welcome to the HGuide_template wiki!
-# 1. What is HGuide?   
+## 1. What is HGuide?   
 - **" HGude "** is a development model like template to help people to use their applications faster. It points some operations like buttons by pop-up and highlighting. This is very simple conception but most of applications ignore it.  
-***
-# 2. Operation  
+
+## 2. Operation  
 (1) Pop-up : when intro-pages/services are on systems, pop-up is going to operate.  
 (2) highlight : when step-by-step pages/services are on systems, highlight is going to operate.  
-***
-# 3. Achitec  
+
+## 3. Achitec  
 (1) usecase  
-![< Sorry, not found >](~/Pictures/hg1.png)
+![< Sorry, not found >](~/Pictures/hg1.png)  
 (2) activity  
-![< Sorry, not found >](~/Pictures/hg_actu.png)
+![< Sorry, not found >](~/Pictures/hg_actu.png)  
