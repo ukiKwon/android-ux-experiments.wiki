@@ -8,6 +8,6 @@ Welcome to the HGuide_template wiki!
 
 ## 3. Achitec  
 (1) usecase  
-![< Sorry, not found >](https://github.com/snrndi121/HGuide_template/tree/master/doc/uml/pic/hg_usecase.png)  
+![< Sorry, not found >](https://github.com/snrndi121/HGuide_template/blob/master/doc/uml/pic/hg_usecase.png)  
 (2) activity  
-![< Sorry, not found >](https://github.com/snrndi121/HGuide_template/tree/master/doc/uml/pic/hg_activity.png)  
+![< Sorry, not found >](https://github.com/snrndi121/HGuide_template/blob/master/doc/uml/pic/hg_activity.png)  
