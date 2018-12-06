@@ -2,8 +2,9 @@
 - **" HGude "** is a development model like template to help people to use their applications conveniently. It points some operations like buttons by pop-up and highlighting. This is very simple conception but most of applications ignore it.  
 
 ## 2. Operation  
-(1) Pop-up : when intro-pages/services are on systems, pop-up is going to operate.  
-(2) Highlight : when step-by-step pages/services are on systems, highlight is going to operate.  
+- Pop-up : when intro-pages/services are on systems, pop-up is going to operate.  
+- Highlight : when step-by-step pages/services are on systems, highlight is going to operate.  
+- Pointer : when users have no idea where to click, pointer is going to operate.
 
 ## 3. Achitec  
 (1) usecase  
