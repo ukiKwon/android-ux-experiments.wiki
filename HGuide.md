@@ -1,5 +1,5 @@
 ## 1. What is HGuide?   
-- **" HGude "** is a development model like template to help people to use their applications faster. It points some operations like buttons by pop-up and highlighting. This is very simple conception but most of applications ignore it.  
+- **" HGude "** is a development model like template to help people to use their applications conveniently. It points some operations like buttons by pop-up and highlighting. This is very simple conception but most of applications ignore it.  
 
 ## 2. Operation  
 (1) Pop-up : when intro-pages/services are on systems, pop-up is going to operate.  
