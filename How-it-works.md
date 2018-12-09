@@ -1,5 +1,5 @@
 ** 1. Operation
 - Hight and focusing
-![scenario1 missing](https://github.com/snrndi121/HGuide_template/blob/master/doc/res/operation/scene1.gif)  
+<a href="https://imgflip.com/gif/2oj8e9"><img src="https://i.imgflip.com/2oj8e9.gif" title="made at imgflip.com"/></a>
 
 - (going on)
